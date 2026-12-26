@@ -8,7 +8,7 @@ Accessibility test
 Best practices 
 Overall Total
 
-Key Bugs
+#Key Bugs
 Failed SEO audit check
 High AA contrast
 Mobile horizontal overflow risk
